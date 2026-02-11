@@ -1,0 +1,91 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2685.3">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 16.0px Arial; color: #0a0a0a; -webkit-text-stroke: #0a0a0a; background-color: #eceff2}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 16.0px Arial; color: #0a0a0a; -webkit-text-stroke: #0a0a0a; background-color: #eceff2; min-height: 18.0px}
+    span.s1 {font-kerning: none}
+  </style>
+</head>
+<body>
+<p class="p1"><span class="s1">&lt;!DOCTYPE html&gt;</span></p>
+<p class="p1"><span class="s1">&lt;html lang="zh-CN"&gt;</span></p>
+<p class="p1"><span class="s1">&lt;head&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;meta charset="UTF-8"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;title&gt;送给最可爱的你 ❤️&lt;/title&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;style&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>body { margin: 0; padding: 0; background: #ffe6e6; font-family: 'Microsoft YaHei', sans-serif; display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100vh; overflow: hidden; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.container { text-align: center; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.hongbao { width: 200px; height: 300px; background: #ff4d4d; border-radius: 20px; position: relative; box-shadow: 0 10px 25px rgba(0,0,0,0.2); cursor: pointer; transition: transform 0.3s; display: flex; align-items: center; justify-content: center; flex-direction: column; color: #fff; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.hongbao:hover { transform: translateY(-5px); }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.hongbao:active { transform: scale(0.95); }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.lid { position: absolute; top: 0; width: 100%; height: 100px; background: #ff6666; border-radius: 20px 20px 50% 50%; z-index: 2; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.message { font-size: 24px; margin-top: 20px; font-weight: bold; min-height: 60px; color: #ff4d4d; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.btn { margin-top: 30px; padding: 10px 30px; background: #ff4d4d; color: white; border: none; border-radius: 50px; font-size: 18px; cursor: pointer; display: none; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>h1 { color: #ff4d4d; margin-bottom: 30px; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/style&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/head&gt;</span></p>
+<p class="p1"><span class="s1">&lt;body&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;div class="container"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;h1&gt;✨ 专属好运盲盒 ✨&lt;/h1&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="hongbao" id="redPacket" onclick="openPacket()"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="lid"&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div style="font-size: 40px; z-index: 3;"&gt;🎁&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;p style="z-index: 3;"&gt;点我开启&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="message" id="result"&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;button class="btn" id="resetBtn" onclick="reset()"&gt;再抽一次&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;script&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>const prizes = [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>"🎟️ 无限期抱抱券 x1",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>"🧋 今晚奶茶我请客",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>"👑 做一天你的小跟班",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>"💆‍♂️ 专属按摩服务 30分钟",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>"🛒 帮清空一项购物车商品",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>"🌹 下次见面送你一束花"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>];</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function openPacket() {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const packet = document.getElementById('redPacket');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const result = document.getElementById('result');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const btn = document.getElementById('resetBtn');</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">            </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// 简单的摇晃动画</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>packet.style.transform = "rotate(5deg)";</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>setTimeout(() =&gt; packet.style.transform = "rotate(-5deg)", 100);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>setTimeout(() =&gt; packet.style.transform = "rotate(0deg)", 200);</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// 显示结果</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>setTimeout(() =&gt; {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>packet.style.display = 'none';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>const randomPrize = prizes[Math.floor(Math.random() * prizes.length)];</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>result.innerHTML = `恭喜获得：&lt;br&gt;${randomPrize}`;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>btn.style.display = 'inline-block';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>confettiEffect(); // 简单撒花效果示意</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>}, 300);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function reset() {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>document.getElementById('redPacket').style.display = 'flex';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>document.getElementById('result').innerHTML = '';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>document.getElementById('resetBtn').style.display = 'none';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">        </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function confettiEffect() {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// 可以在这里接入 canvas-confetti 库，或者简单的表情雨</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>document.body.style.backgroundColor = "#fff0f5";</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/script&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/body&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/html&gt;</span></p>
+</body>
+</html>
